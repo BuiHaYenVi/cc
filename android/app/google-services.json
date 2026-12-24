@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "433751671190",
+    "project_id": "court-4e83d",
+    "storage_bucket": "court-4e83d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:433751671190:android:eb9dc482a8cade686a1db7",
+        "android_client_info": {
+          "package_name": "com.example.court"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD_e9zAHYYeVhyEbttNcubLQn_jG158OWM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
